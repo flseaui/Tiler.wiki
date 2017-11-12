@@ -1,4 +1,4 @@
 Welcome to the Tiler wiki!
 
-"Features":
+"**Features**":
  * eraser is a bug
